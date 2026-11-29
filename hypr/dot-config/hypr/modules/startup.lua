@@ -7,6 +7,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("wl-paste --watch cliphist store")
     hl.exec_cmd("vesktop")
     hl.exec_cmd("snappy-switcher --daemon")
+    hl.exec_cmd("wayscriber --daemon")
 end)
 
 -- ENVIRONMENT VARIABLES --
