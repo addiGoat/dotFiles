@@ -49,3 +49,5 @@ alias grep     'grep --color=auto'
 abbr -a --position anywhere -- --help '--help | bat -plhelp'
 abbr mesonc "meson compile -C build"
 abbr mesoninit "meson setup build"
+
+abbr manc "cppman"
