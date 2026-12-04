@@ -1,7 +1,7 @@
 local languages = {
+    "c_sharp",
     "cpp",
     "css",
-    "c_sharp",
     "gdscript",
     "html",
     "javascript",
@@ -9,6 +9,8 @@ local languages = {
     "markdown",
     "markdown_inline",
     "python",
+    "rust",
+    "toml"
 }
 
 local filetypes = {
@@ -21,7 +23,10 @@ local filetypes = {
     "lua",
     "markdown",
     "python",
+    "rust",
+    "toml"
 }
+
 return {
     {
         'nvim-treesitter/nvim-treesitter',

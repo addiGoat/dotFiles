@@ -13,6 +13,20 @@ return {
         "ts_ls",
       },
     },
+    config = function(_, opts)
+        require("mason-lspconfig").setup(opts)
+
+        vim.lsp.config("rust_analyzer", {
+            settings = {
+                ["rust-analyzer"] = {
+                    check = {
+                        command = "clippy",
+                    }
+                }
+            }
+        })
+        vim.lsp.enable("rust_analyzer")
+    end
   },
   {
     "WhoIsSethDaniel/mason-tool-installer.nvim",
