@@ -7,6 +7,7 @@ return{
         opts = {
             direction = "horizontal",
             size = 15,
+            persist_mode = false,
             start_in_insert = true,
             insert_mappings = false,
             terminal_mappings = false,

@@ -15,14 +15,11 @@ vim.api.nvim_create_autocmd("InsertLeave", {
   end
 })
 
-vim.api.nvim_create_autocmd("BufEnter", {
-    pattern = { "*.cpp", "*.h" },
+vim.api.nvim_create_autocmd({ "BufEnter", "WinEnter", "TermOpen" }, {
     callback = function()
-        vim.system({
-            "hyprctl",
-            "dispatch",
-            'hl.dsp.focus({ window = "class:neovide" })',
-        }, { text = true })
+        if vim.bo.buftype == "terminal" then
+            vim.cmd("startinsert")
+        end
     end,
 })
 
