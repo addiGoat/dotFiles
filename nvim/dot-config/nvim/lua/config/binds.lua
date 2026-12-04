@@ -23,6 +23,7 @@ map('n', '<leader>cn', '<cmd>cnext<CR>', 'Jump to next quickfix')
 map('n', '<leader>cp', '<cmd>cprev<CR>', 'Jump to previous quickfix')
 map('n', '<leader>co', '<cmd>copen<CR>', 'Open quickfix menu')
 map('n', '<leader>cx', '<cmd>cclose<CR>', 'Close quickfix menu')
+map('n', 'g[', '<C-t>', 'Pop tag stack')
 
 vim.api.nvim_create_user_command("W",    "w",    {})
 vim.api.nvim_create_user_command("Q",    "q",    {})
