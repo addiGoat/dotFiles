@@ -8,14 +8,15 @@ hl.config({
         numlock_by_default = true,
 
         follow_mouse = 1,
-
-        sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
+        sensitivity = 0,
+        accel_profile = "flat",
 
         repeat_rate = 45,
         repeat_delay = 200,
 
         touchpad = {
             natural_scroll = true,
+            clickfinger_behavior = true
         },
     },
 })
