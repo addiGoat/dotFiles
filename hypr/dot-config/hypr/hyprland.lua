@@ -32,4 +32,4 @@ require("modules.special_workspaces")
 require("plugins.dynamic-cursors")
 
 -- HyprMod managed settings
-require("hyprland-gui")
+-- require("hyprland-gui")
