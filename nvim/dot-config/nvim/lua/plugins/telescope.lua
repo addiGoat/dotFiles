@@ -33,11 +33,13 @@ return {
             vim.keymap.set('n', '<Leader>fg', builtin.live_grep, { desc = 'Live grep project' })
             vim.keymap.set('n', '<Leader>fh', builtin.help_tags, { desc = 'Search help docs' })
             vim.keymap.set('n', '<Leader>fb', builtin.buffers, { desc = 'Search buffers' })
+            vim.keymap.set("n", "<leader>f/", builtin.current_buffer_fuzzy_find, { desc = "Find in current buffer" })
+
             vim.keymap.set('n', '<Leader>fc', function()
-                require('telescope.builtin').find_files {
+                builtin.find_files {
                     cwd = vim.fn.stdpath("config")
                 }
-            end)
+            end, { desc = 'Find files in neovim config'})
         end
     },
     {
