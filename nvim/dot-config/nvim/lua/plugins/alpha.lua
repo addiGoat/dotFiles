@@ -11,7 +11,10 @@ return {
                 require('telescope.builtin').find_files {
                     cwd = vim.fn.stdpath("config")
                 }
-                end)
+                end),
+                dashboard.button("g", " Open Neogit", ":Neogit<CR>"),
+                dashboard.button("q", " Close Neovim", ":q<CR>")
+
             }
             require'alpha'.setup(dashboard.config)
         end
