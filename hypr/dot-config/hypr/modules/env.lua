@@ -10,7 +10,7 @@ end
 
 M.hostname = read_file("/etc/hostname")
 
-M.is_desktop = M.hostname == "addiGoat-Desktop"
+M.is_desktop = M.hostname == "addigoat"
 M.is_laptop = M.hostname == "archLaptop-addi"
 
 return M
