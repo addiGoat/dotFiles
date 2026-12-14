@@ -3,8 +3,7 @@
 add_newline = true
 
 format = """
-[╭─](fg:surface2)\
-[▐](fg:red)\
+[█](fg:red)\
 [󰣇](bg:red fg:#f4c2e7)\
 $username\
 [](bg:peach fg:red)\
@@ -30,9 +29,8 @@ $fill\
 $cmd_duration\
 [](fg:red bg:peach)\
 $time\
-[   ](fg:crust)\
 $line_break\
-[╰─](fg:surface2)\
+[ ╰─](fg:surface2)\
 $character"""
 
 # ░
