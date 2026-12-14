@@ -134,3 +134,13 @@ hl.on("window.open", function(w)
 
     end
 end)
+
+
+hl.bind("SUPER + D", hl.dsp.workspace.toggle_special("diversion"))
+
+hl.window_rule({
+    name = "diversion-workspace",
+    match = { class = "diversion-desktop" },
+    workspace = "special:diversion silent",
+    fullscreen = true
+})

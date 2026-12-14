@@ -84,10 +84,6 @@ local window_profiles = {
         match = { initial_title = "HyprFM" },
         tags = { "utility" },
     },
-    {
-        match = { class = "diversion-desktop" },
-        tags = { "float", "scratchpad" },
-    },
 }
 
 
