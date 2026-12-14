@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Epic Games Launcher
+Comment=vibeslopped epic launcher
+
+Type=Application
+Categories=Game
+
+Exec=sh -c "$HOME/Applications/EpicGamesLauncher.AppImage"
