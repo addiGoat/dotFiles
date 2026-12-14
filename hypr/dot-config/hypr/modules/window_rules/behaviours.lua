@@ -18,7 +18,8 @@ hl.window_rule({
 
 hl.window_rule({
      match = { tag = "float"},
-     float = true
+     float = true,
+     size = {1280, 720}
 })
 
 hl.window_rule({
@@ -29,4 +30,9 @@ hl.window_rule({
 hl.window_rule({
      match = { tag = "opaque"},
      opaque = true
+})
+
+hl.window_rule({
+    match = { tag = "scratchpad" },
+    workspace = "special:scratchpad"
 })
