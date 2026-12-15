@@ -9,6 +9,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("snappy-switcher --daemon")
     hl.exec_cmd("wayscriber --daemon")
     hl.exec_cmd("~/Applications/diversion.AppImage")
+    hl.exec_cmd("sleep 30 && steam -silent")
 end)
 
 -- ENVIRONMENT VARIABLES --
