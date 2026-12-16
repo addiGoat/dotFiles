@@ -1,37 +1,31 @@
 * {
-  bg0: #24273A;
-  bg1: #26233a;
-  fg0: #e0def4;
-  fg1: #908caa;
+  font: "JetBrainsMono Nerd Font 14";
 
-  blue: #718ec9;
-  blue-trans: #718ec915;
+  bg: #1d1f23;
+  fg: #d8d0c8;
 }
 
 window {
-  background-color: transparent;
-  border: 2px;
-  border-color: transparent;
-  border-radius: 12px;
-  padding: 6px;
-
   location: south;
-  y-offset: -100px;
+  anchor: south;
+  width: 100%;
+
+  children: [inputbar];
+  background-color: @bg;
+  border-color: @bg;
 }
 
-mainbox {
-  children: [inputbar];
-}
-  
 inputbar {
-  background-color: @bg0;
-  border: 2px;
-  border-color: @blue;
-  border-radius: 10px;
-  margin: 0 0 0 0;
+  background-color: @bg;
+  children: [prompt, entry];
 }
 
 entry {
   padding: 10px;
-  text-color: @fg0;
+  text-color: @fg;
+}
+
+prompt {
+  text-color: @fg;
+  padding: 0 0 0 20;
 }
