@@ -1,9 +1,19 @@
 local function compile()
-    local default = vim.b.compile_command or vim.bo.makeprg
+    local default = {}
+
+    local command_file = vim.fs.root(0, 'compile_command_nvim')
+
+    if command_file ~= nil then
+       default = vim.fn.readfile(command_file .. '/compile_command_nvim')
+    end
+
+    if vim.tbl_isempty(default) then
+        default[1] = vim.b.compile_command or vim.bo.makeprg
+    end
 
     local command = vim.fn.input({
         prompt = "Compile command: ",
-        default = default,
+        default = default[1],
         completion = "shellcmd",
     })
 
@@ -15,10 +25,6 @@ local function compile()
     vim.bo.makeprg = command
 
     vim.cmd("make!")
-
-    if #vim.fn.getqflist() > 0 then
-        vim.cmd("copen")
-    end
 end
 
 vim.api.nvim_create_user_command("Compile", compile, {})
