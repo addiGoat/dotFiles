@@ -30,6 +30,3 @@ require("modules.special_workspaces")
 -- require("plugins.foxyd")
 
 require("plugins.dynamic-cursors")
-
--- HyprMod managed settings
--- require("hyprland-gui")
