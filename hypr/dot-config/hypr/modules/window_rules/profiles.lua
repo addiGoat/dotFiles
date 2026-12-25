@@ -84,6 +84,10 @@ local window_profiles = {
         match = { initial_title = "HyprFM" },
         tags = { "utility" },
     },
+    {
+        match = { class = "com.notion.app.desktop.notion" },
+        tags = { "float", "scratchpad" },
+    },
 }
 
 

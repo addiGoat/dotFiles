@@ -51,3 +51,4 @@ abbr mesonc "meson compile -C build"
 abbr mesoninit "meson setup build"
 
 abbr manc "cppman"
+abbr jjgp "jj git push --bookmark main --remote cherri --remote origin"

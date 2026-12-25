@@ -35,29 +35,6 @@ hl.on("workspace.created", function(ws)
     end
 end)
 
--- Notion workspace
-local notion_workspace = "special:notion"
-
-hl.bind("SUPER + N", hl.dsp.workspace.toggle_special("notion"))
-hl.window_rule({
-    name = "notion-special-workspace",
-    match = { class = "com.notion.app.desktop.notion" },
-    float = true,
-    workspace = notion_workspace,
-    size = {1280, 720},
-})
-
-
-hl.on("workspace.created", function(ws)
-    if ws.name ~= notion_workspace then
-        return
-    end
-
-    if ws.is_empty then
-        hl.exec_cmd("com.notion.app.desktop.notion", { workspace = notion_workspace })
-    end
-end)
-
 -- Discord workspace
 local discord_workspace = "special:discord"
 
