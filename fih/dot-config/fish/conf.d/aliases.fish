@@ -12,6 +12,12 @@ abbr ssh        'kitten ssh'
 abbr stow       'stow --dotfiles'
 abbr v          'nvim'
 
+# jj abbreviations
+abbr jjd 'jj describe'
+abbr jjl 'jj log'
+abbr jjn 'jj new'
+abbr jjp 'jj split'
+abbr jjs 'jj status'
 
 # Helpers
 
