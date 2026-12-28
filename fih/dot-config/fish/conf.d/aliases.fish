@@ -13,6 +13,8 @@ abbr stow       'stow --dotfiles'
 abbr v          'nvim'
 
 # jj abbreviations
+abbr --add --position anywhere -- -r- '-r @-'
+
 abbr jjd 'jj describe'
 abbr jjl 'jj log'
 abbr jjn 'jj new'
@@ -44,3 +46,4 @@ alias grep     'grep --color=auto'
 
 # Automatically pipe help output through bat
 abbr -a --position anywhere -- --help '--help | bat -plhelp'
+
