@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=OpenAzoth
+Comment=ROG Azoth Keyboard Configurator
+
+Type=Application
+Categories=Settings;HardwareSettings;
+
+Exec=helium-browser --app=https://albzo.github.io/OpenAzoth
+
