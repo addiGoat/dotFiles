@@ -16,7 +16,7 @@ function new
         set -f file_name (
                 string join - (
                     string split ' ' (
-                        read -P "File name: "
+                        read -P "File name (Omit Extension): "
                 )
             )
         )
