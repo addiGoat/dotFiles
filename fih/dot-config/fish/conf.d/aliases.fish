@@ -47,3 +47,4 @@ alias grep     'grep --color=auto'
 # Automatically pipe help output through bat
 abbr -a --position anywhere -- --help '--help | bat -plhelp'
 
+abbr nvimlab "env NVIM_APPNAME=nvimlab nvim"
